@@ -1,0 +1,25 @@
+From 5562eac7f1bc03cee0a125a3eb8547e721d32ebc Mon Sep 17 00:00:00 2001
+From: Josh Grossman <13623828+tghosth@users.noreply.github.com>
+Date: Thu, 17 Dec 2026 06:32:33 +0200
+Subject: [PATCH] Link to the permanent AppSec Israel 2018 archive
+
+---
+ index.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/index.md b/index.md
+index 0a5968a..1c04f59 100644
+--- a/index.md
++++ b/index.md
+@@ -14,7 +14,7 @@
+ The agendas and **links for webinars** for the [training day](Training) and the [main track talks](Agenda) have now been published!
+ 
+ The annual OWASP AppSec Israel Conference is the largest conference in Israel for application security,  
+-and regularly draws hundreds of participants. [Over 700 people attended the previous conference](https://2018.appsecil.org)! 
++and regularly draws hundreds of participants. [Over 700 people attended the previous conference](https://appsecil.org/2018/)!
+ 
+ But AppSecIL is not just for security experts!
+ 
+-- 
+2.56.1
+
